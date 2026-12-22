@@ -1,56 +1,175 @@
-# robots.txt for rezapython.ir
+# Version: v6.2.4 | Updated: 2026-12-15 | Project: rezapython.ir (sayet)
+# robots.txt for REZA PYTHON (rezapython.ir)
 # Generated & Maintained by Agent 8 (SEO & GEO Specialist)
 
 # Standard Search Engines
 User-agent: Googlebot
 Allow: /
+Allow: /about/
 Allow: /articles/
+Allow: /products/python-code-bot/
+Allow: /brief/
+Allow: /feed/
 Disallow: /admin/
+Disallow: /panel/
 Disallow: /api/
 Disallow: /static/admin/
 
 User-agent: Bingbot
 Allow: /
+Allow: /about/
 Allow: /articles/
+Allow: /products/python-code-bot/
+Allow: /brief/
+Allow: /feed/
 Disallow: /admin/
+Disallow: /panel/
 Disallow: /api/
+Disallow: /static/admin/
 
 # AI Search & Generative Engines (GEO Optimization)
 User-agent: GPTBot
 Allow: /
+Allow: /about/
 Allow: /articles/
+Allow: /products/python-code-bot/
+Allow: /brief/
+Allow: /feed/
+Allow: /llms.txt
+Allow: /llms-full.txt
 Disallow: /admin/
+Disallow: /panel/
+Disallow: /api/
+Disallow: /static/admin/
 
 User-agent: OAI-SearchBot
 Allow: /
+Allow: /about/
 Allow: /articles/
+Allow: /products/python-code-bot/
+Allow: /brief/
+Allow: /feed/
+Allow: /llms.txt
+Allow: /llms-full.txt
 Disallow: /admin/
+Disallow: /panel/
+Disallow: /api/
+Disallow: /static/admin/
+
+User-agent: ChatGPT-User
+Allow: /
+Allow: /about/
+Allow: /articles/
+Allow: /products/python-code-bot/
+Allow: /brief/
+Allow: /feed/
+Allow: /llms.txt
+Allow: /llms-full.txt
+Disallow: /admin/
+Disallow: /panel/
+Disallow: /api/
+Disallow: /static/admin/
 
 User-agent: PerplexityBot
 Allow: /
+Allow: /about/
 Allow: /articles/
+Allow: /products/python-code-bot/
+Allow: /brief/
+Allow: /feed/
+Allow: /llms.txt
+Allow: /llms-full.txt
 Disallow: /admin/
+Disallow: /panel/
+Disallow: /api/
+Disallow: /static/admin/
 
 User-agent: ClaudeBot
 Allow: /
+Allow: /about/
 Allow: /articles/
+Allow: /products/python-code-bot/
+Allow: /brief/
+Allow: /feed/
+Allow: /llms.txt
+Allow: /llms-full.txt
 Disallow: /admin/
+Disallow: /panel/
+Disallow: /api/
+Disallow: /static/admin/
+
+User-agent: anthropic-ai
+Allow: /
+Allow: /about/
+Allow: /articles/
+Allow: /products/python-code-bot/
+Allow: /brief/
+Allow: /feed/
+Allow: /llms.txt
+Allow: /llms-full.txt
+Disallow: /admin/
+Disallow: /panel/
+Disallow: /api/
+Disallow: /static/admin/
 
 User-agent: Google-Extended
 Allow: /
+Allow: /about/
 Allow: /articles/
+Allow: /products/python-code-bot/
+Allow: /brief/
+Allow: /feed/
+Allow: /llms.txt
+Allow: /llms-full.txt
 Disallow: /admin/
+Disallow: /panel/
+Disallow: /api/
+Disallow: /static/admin/
 
 User-agent: Applebot-Extended
 Allow: /
+Allow: /about/
 Allow: /articles/
+Allow: /products/python-code-bot/
+Allow: /brief/
+Allow: /feed/
+Allow: /llms.txt
+Allow: /llms-full.txt
 Disallow: /admin/
+Disallow: /panel/
+Disallow: /api/
+Disallow: /static/admin/
+
+User-agent: CCBot
+Allow: /
+Allow: /about/
+Allow: /articles/
+Allow: /products/python-code-bot/
+Allow: /brief/
+Allow: /feed/
+Allow: /llms.txt
+Allow: /llms-full.txt
+Disallow: /admin/
+Disallow: /panel/
+Disallow: /api/
+Disallow: /static/admin/
 
 # Catch-all
 User-agent: *
 Allow: /
+Allow: /about/
+Allow: /articles/
+Allow: /products/python-code-bot/
+Allow: /brief/
+Allow: /feed/
 Disallow: /admin/
+Disallow: /panel/
 Disallow: /api/
+Disallow: /static/admin/
 
-# Sitemap Location
+# Sitemap & Syndication
 Sitemap: https://rezapython.ir/sitemap.xml
+
+# GEO: AI engines guides
+# LLMs: https://rezapython.ir/llms.txt
+# LLMs-Full: https://rezapython.ir/llms-full.txt
